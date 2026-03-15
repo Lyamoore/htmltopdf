@@ -1,0 +1,33 @@
+@page {
+  size: A4;
+  margin: 0;
+}
+
+.page {
+  width: 2480px;
+  height: 3510px;
+  padding: 90px;
+  box-sizing: border-box;
+  page-break-after: always;
+}
+
+.page:last-child {
+  page-break-after: auto;
+}
+
+.card,
+.table,
+.section {
+  -moz-column-break-inside: avoid;
+  break-inside: avoid;
+  page-break-inside: avoid;
+}
+
+@media print {
+  body {
+    background: white;
+  }
+  .page {
+    page-break-after: always;
+  }
+}

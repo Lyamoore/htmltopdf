@@ -1,0 +1,264 @@
+.page-1 {
+  &__header {
+    background-color: $color-dark;
+    color: $color-white;
+    display: flex;
+    align-items: center;
+    border-radius: $border-radius-block;
+    padding: 47px 79px;
+
+    &-left {
+      display: flex;
+      align-items: center;
+    }
+
+    &-title {
+      min-width: 710px;
+      line-height: 1;
+    }
+
+    &-qr-code {
+      display: flex;
+      align-items: center;
+      column-gap: 27px;
+    }
+
+    &__divider {
+      width: 2px;
+      height: 100px;
+      background-color: #fff;
+      opacity: 30%;
+
+      &--small {
+        margin-inline: 50px;
+      }
+
+      &--medium {
+        margin-inline: 113px;
+      }
+
+      &--large {
+        margin-inline: 160px 114px;
+      }
+    }
+  }
+
+  &__main {
+    margin-block: 81px 204px;
+    height: 2299px;
+    display: flex;
+    column-gap: 30px;
+
+    &-left {
+      width: 913px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    &-right {
+      width: 1357px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+  }
+
+  &__block {
+    background-color: $color-bg-section-light;
+    border-radius: $border-radius-block;
+    padding: 60px;
+
+    &-card {
+      background-color: $color-white;
+      border-radius: $border-radius-block;
+    }
+
+    &-title {
+      margin-bottom: 28px;
+
+      &--description {
+        font-weight: 400;
+        font-size: 30px;
+      }
+    }
+  }
+
+  &__report-info-card {
+    height: 311px;
+
+    &__title {
+      margin-bottom: 15px;
+    }
+  }
+
+  &__report-object {
+    background-color: $color-accent-primary;
+    color: $color-white;
+    height: 570px;
+    display: flex;
+    flex-direction: column;
+    row-gap: 51px;
+
+    &-title {
+      height: 66.5px;
+      margin-bottom: 15px;
+    }
+
+    &-description {
+      max-width: 713px;
+      font-weight: 500;
+    }
+
+    &-divider {
+      width: 714px;
+      height: 4px;
+      background-color: #fff;
+      opacity: 20%;
+    }
+  }
+
+  &__report-use {
+    height: 789px;
+
+    &__block {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px 24px;
+
+      &-card {
+        width: 383px;
+        height: 94px;
+        display: flex;
+        align-items: center;
+        padding: 27px 30px;
+        column-gap: 27px;
+
+        &--full {
+          flex-basis: 100%;
+        }
+      }
+    }
+
+    &__title {
+      line-height: 1;
+
+      &--second {
+        margin-top: 41px;
+      }
+    }
+  }
+
+  &__report-risks {
+    height: 883px;
+
+    &__block {
+      height: 667px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+
+      &-card {
+        width: 100%;
+        height: 167px;
+        padding: 41px 45px;
+        display: flex;
+        align-items: center;
+        column-gap: 45px;
+      }
+    }
+  }
+
+  &__report-sale {
+    height: 570px;
+
+    &__block {
+      display: flex;
+
+      &--first {
+        margin-bottom: 20px;
+      }
+
+      &-card {
+        padding: 30px 40px;
+        height: 167px;
+        width: 467px;
+        display: flex;
+        flex-direction: column;
+        row-gap: 10px;
+
+        &--first {
+          width: 269px;
+        }
+
+        &--middle {
+          margin-inline: 19px 16px;
+        }
+      }
+    }
+  }
+
+  &__report-rent {
+    height: 383px;
+
+    &__block {
+      display: flex;
+      justify-content: space-between;
+
+      &-card {
+        padding: 30px 40px 35px;
+        width: 610px;
+        height: 167px;
+        display: flex;
+        flex-direction: column;
+        row-gap: 10px;
+      }
+    }
+  }
+
+  &__report-demand {
+    height: 272px;
+  }
+
+  &__footer {
+    height: 509px;
+    border-radius: $border-radius-block;
+    background-color: $color-accent-primary;
+    color: $color-white;
+    line-height: normal;
+    padding: 60px 60px 53px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    &-description {
+      margin-block: 15px 29px;
+    }
+
+    &-list {
+      display: flex;
+      flex-direction: column;
+      row-gap: 15px;
+    }
+
+    &-item {
+      font-weight: 500;
+      font-size: 30px;
+      position: relative;
+      padding-left: 34px;
+
+      &::before {
+        content: "";
+        position: absolute;
+        left: 0;
+        top: 50%;
+        transform: translateY(-50%);
+        width: 14px;
+        height: 14px;
+        border-radius: 50%;
+        background-color: #fff;
+      }
+    }
+  }
+}

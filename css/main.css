@@ -1,0 +1,347 @@
+@font-face {
+  font-family: "DMSans";
+  src: url("../assets/fonts/DMSans-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "DMSans";
+  src: url("../assets/fonts/DMSans-Medium.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "DMSans";
+  src: url("../assets/fonts/DMSans-Bold.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+  margin: 0;
+  font-weight: inherit;
+}
+
+body {
+  margin: 0;
+  font-family: "DMSans", Arial, sans-serif;
+  font-weight: 400;
+  color: #141313;
+  letter-spacing: -0.02em;
+}
+
+h1 {
+  font-weight: 700;
+  font-size: 50px;
+}
+
+h2 {
+  font-weight: 700;
+  font-size: 50px;
+}
+
+h3 {
+  font-weight: 700;
+  font-size: 40px;
+}
+
+p {
+  font-weight: 400;
+  font-size: 30px;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+ul,
+ol {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+.icon-fixed {
+  flex-shrink: 0;
+}
+
+@page {
+  size: A4;
+  margin: 0;
+}
+.page {
+  width: 2480px;
+  height: 3510px;
+  padding: 90px;
+  box-sizing: border-box;
+  page-break-after: always;
+}
+
+.page:last-child {
+  page-break-after: auto;
+}
+
+.card,
+.table,
+.section {
+  -moz-column-break-inside: avoid;
+  break-inside: avoid;
+  page-break-inside: avoid;
+}
+
+@media print {
+  body {
+    background: white;
+  }
+  .page {
+    page-break-after: always;
+  }
+}
+.page-1__header {
+  background-color: #141313;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  border-radius: 60px;
+  padding: 47px 79px;
+}
+.page-1__header-left {
+  display: flex;
+  align-items: center;
+}
+.page-1__header-title {
+  min-width: 710px;
+  line-height: 1;
+}
+.page-1__header-qr-code {
+  display: flex;
+  align-items: center;
+  -moz-column-gap: 27px;
+       column-gap: 27px;
+}
+.page-1__header__divider {
+  width: 2px;
+  height: 100px;
+  background-color: #fff;
+  opacity: 30%;
+}
+.page-1__header__divider--small {
+  margin-inline: 50px;
+}
+.page-1__header__divider--medium {
+  margin-inline: 113px;
+}
+.page-1__header__divider--large {
+  margin-inline: 160px 114px;
+}
+.page-1__main {
+  margin-block: 81px 204px;
+  height: 2299px;
+  display: flex;
+  -moz-column-gap: 30px;
+       column-gap: 30px;
+}
+.page-1__main-left {
+  width: 913px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.page-1__main-right {
+  width: 1357px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.page-1__block {
+  background-color: #f1f1f1;
+  border-radius: 60px;
+  padding: 60px;
+}
+.page-1__block-card {
+  background-color: #ffffff;
+  border-radius: 60px;
+}
+.page-1__block-title {
+  margin-bottom: 28px;
+}
+.page-1__block-title--description {
+  font-weight: 400;
+  font-size: 30px;
+}
+.page-1__report-info-card {
+  height: 311px;
+}
+.page-1__report-info-card__title {
+  margin-bottom: 15px;
+}
+.page-1__report-object {
+  background-color: #ae895c;
+  color: #ffffff;
+  height: 570px;
+  display: flex;
+  flex-direction: column;
+  row-gap: 51px;
+}
+.page-1__report-object-title {
+  height: 66.5px;
+  margin-bottom: 15px;
+}
+.page-1__report-object-description {
+  max-width: 713px;
+  font-weight: 500;
+}
+.page-1__report-object-divider {
+  width: 714px;
+  height: 4px;
+  background-color: #fff;
+  opacity: 20%;
+}
+.page-1__report-use {
+  height: 789px;
+}
+.page-1__report-use__block {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px 24px;
+}
+.page-1__report-use__block-card {
+  width: 383px;
+  height: 94px;
+  display: flex;
+  align-items: center;
+  padding: 27px 30px;
+  -moz-column-gap: 27px;
+       column-gap: 27px;
+}
+.page-1__report-use__block-card--full {
+  flex-basis: 100%;
+}
+.page-1__report-use__title {
+  line-height: 1;
+}
+.page-1__report-use__title--second {
+  margin-top: 41px;
+}
+.page-1__report-risks {
+  height: 883px;
+}
+.page-1__report-risks__block {
+  height: 667px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.page-1__report-risks__block-card {
+  width: 100%;
+  height: 167px;
+  padding: 41px 45px;
+  display: flex;
+  align-items: center;
+  -moz-column-gap: 45px;
+       column-gap: 45px;
+}
+.page-1__report-sale {
+  height: 570px;
+}
+.page-1__report-sale__block {
+  display: flex;
+}
+.page-1__report-sale__block--first {
+  margin-bottom: 20px;
+}
+.page-1__report-sale__block-card {
+  padding: 30px 40px;
+  height: 167px;
+  width: 467px;
+  display: flex;
+  flex-direction: column;
+  row-gap: 10px;
+}
+.page-1__report-sale__block-card--first {
+  width: 269px;
+}
+.page-1__report-sale__block-card--middle {
+  margin-inline: 19px 16px;
+}
+.page-1__report-rent {
+  height: 383px;
+}
+.page-1__report-rent__block {
+  display: flex;
+  justify-content: space-between;
+}
+.page-1__report-rent__block-card {
+  padding: 30px 40px 35px;
+  width: 610px;
+  height: 167px;
+  display: flex;
+  flex-direction: column;
+  row-gap: 10px;
+}
+.page-1__report-demand {
+  height: 272px;
+}
+.page-1__footer {
+  height: 509px;
+  border-radius: 60px;
+  background-color: #ae895c;
+  color: #ffffff;
+  line-height: normal;
+  padding: 60px 60px 53px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.page-1__footer-description {
+  margin-block: 15px 29px;
+}
+.page-1__footer-list {
+  display: flex;
+  flex-direction: column;
+  row-gap: 15px;
+}
+.page-1__footer-item {
+  font-weight: 500;
+  font-size: 30px;
+  position: relative;
+  padding-left: 34px;
+}
+.page-1__footer-item::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background-color: #fff;
+}/*# sourceMappingURL=main.css.map */
